@@ -6,8 +6,8 @@ Dieses Battery Management System ist eine Kombination aus einer Openhardware Pla
 * Kosten pro BMS Platine <20€
 * Modulübergreifendes Balancing durch eine Headunit möglich
 * Zwei Betriebsmodi
-*    -Single - die Zellen eines Batteriemoduls werden mit nur einer BMS Platine standalone gebalanced
-*    -Multi - die Zellen mehrere Batteriemodule werden über mehrere, verteile BMS Platinen gebalanced und über Headunit koordiniert
+    * Single - die Zellen eines Batteriemoduls werden mit nur einer BMS Platine standalone gebalanced
+    * Multi - die Zellen mehrere Batteriemodule werden über mehrere, verteile BMS Platinen gebalanced und über Headunit koordiniert
 * Balancing mit relativ wenig Strom ~40mA, was aber für EV-Batteriemodule reicht
 * Alle BMS Daten werden MQTT zur Verfügung gestellt
 
