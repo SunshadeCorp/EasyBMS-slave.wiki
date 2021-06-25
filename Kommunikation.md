@@ -8,7 +8,7 @@ Im Multimodus werden die Messwerte aller Slaves per WLAN zur Master-Unit gesende
 * WLAN-Hotspot für alle Slaves anbieten
 * MQTT Broker für alle Slaves anbieten
 * Die gesendeten Daten der Slaves auswerten
-* Die zu endladenen Zellen bestimmen
+* Die zu entladenen Zellen bestimmen
 * Die Ausgangssignale an die Slaves senden
 * Bei jeder Art von Störung, Verbindungsabbrüchen oder unerwünschten Messwerten müssen die Hauptrelais (per GPIO am Raspberry angeschlossen) geöffnet werden
 
